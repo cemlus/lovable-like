@@ -1,5 +1,9 @@
-const Page = (): React.ReactNode => {
-  return <div>Welcome to the Home Page</div>;
-}
+const Page = () => {
+  return (
+    <>
+      <div>Welcome to the Home Page</div>
+    </>
+  );
+};
 
 export default Page;
